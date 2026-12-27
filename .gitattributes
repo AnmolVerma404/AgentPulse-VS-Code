@@ -1,0 +1,3 @@
+# GitHub Linguist language overrides
+*.html linguist-detectable=false
+graphify-out/** linguist-generated=true
